@@ -7,13 +7,6 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!--
-    ANTES DE EXPORTAR O PDF:
-    1) Busque "TODO" (Ctrl+F). Todo placeholder está destacado em amarelo na tela.
-    2) Apague os blocos de projeto/experiência que não for usar.
-    3) Rode o validador do W3C e o teste de copiar/colar do PDF no Bloco de Notas.
-  -->
-
   <header>
     <h1>Igor Polvora</h1>
     <p>Software Engineering Student | Aspiring Software Developer &amp; AI Engineer</p>
@@ -28,13 +21,11 @@
   <main>
     <section>
       <h2>Summary</h2>
-      <!--
-        Modelo (2 a 3 linhas, só com fatos):
-        [Level] Software Engineering student at [institution], expected graduation [year].
-        Hands-on experience with [real technologies] through [courses/projects].
-        Seeking an internship in [area] to [what you want to contribute or learn].
-      -->
-      <p><mark>TODO: write a 2-3 line summary with real facts.</mark></p>
+      <p>
+        6th-semester Software Engineering student at UNIASSELVI, expected graduation 2028.
+        Creator of Pronto, a full stack web app in production use at a hotel, built with TypeScript, React, Node.js, and PostgreSQL.
+        Seeking an internship or entry-level full stack position.
+      </p>
     </section>
 
     <section>
@@ -92,14 +83,17 @@
 
     <section>
       <h2>Projects</h2>
-      <!-- Copie o bloco <article> para cada projeto real e apague os que sobrarem. -->
+      <!-- Para outro projeto, copie o bloco <article> abaixo. -->
       <article>
-        <h3><mark>TODO: Project name</mark></h3>
-        <!-- TODO: se houver link, mostre a URL visível: <a href="...">github.com/usuario/projeto</a> -->
-        <p><mark>TODO: one-line description with the technologies used.</mark></p>
+        <h3>Pronto | Task management between hotel departments</h3>
+        <p>Dec 2026 - Present | <a href="https://prontotarefa.com.br" target="_blank" rel="noopener noreferrer">prontotarefa.com.br</a></p>
+        <p>TypeScript, React, Node.js, Fastify, PostgreSQL, Prisma, Docker, GitHub Actions</p>
         <ul>
-          <li><mark>TODO: action verb + what you built + result you can prove.</mark></li>
-          <li><mark>TODO: another real bullet.</mark></li>
+          <li>Identified the problem while working at a hotel reception, validated it with coworkers from reception, supervision, and housekeeping, and defined the MVP</li>
+          <li>Led the product as tech lead and tester, with AI-assisted development (Claude Code): set the business rules, tested each feature, and merged the pull requests</li>
+          <li>Launched a web app, used by hotel staff, to create, assign, and track tasks by department, with a full history of who did what and when</li>
+          <li>REST API with JWT authentication, department-based permissions, data isolation per hotel, and transactions that prevent two people from taking the same task</li>
+          <li>175 automated API tests and CI on every pull request, deployment on Render and Neon, and technical decisions documented in ADRs</li>
         </ul>
       </article>
     </section>
@@ -107,13 +101,12 @@
     <section>
       <h2>Technical Skills</h2>
       <ul>
-        <li><strong>Web Development:</strong> HTML, CSS</li>
-        <li><strong>Version Control:</strong> Git, GitHub</li>
-        <!-- Acrescente só o que você consegue defender em entrevista:
-        <li><strong>Programming Languages:</strong> ...</li>
-        <li><strong>Databases:</strong> ...</li>
-        <li><strong>Agile Methodologies:</strong> ...</li>
-        -->
+        <li><strong>Languages:</strong> TypeScript, JavaScript, SQL, HTML, CSS</li>
+        <li><strong>Front End:</strong> React, Vite</li>
+        <li><strong>Back End:</strong> Node.js, Fastify, REST APIs, JWT</li>
+        <li><strong>Databases:</strong> PostgreSQL, Prisma</li>
+        <li><strong>Testing and DevOps:</strong> Vitest, Docker, GitHub Actions, Render</li>
+        <li><strong>Version Control:</strong> Git, GitHub, pull requests, Conventional Commits</li>
       </ul>
     </section>
 
